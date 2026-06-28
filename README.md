@@ -1,5 +1,7 @@
 # 17 — Incident Response Playbook + Tabletop
 
+[![CI](https://github.com/BL3IP/incident-response-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/BL3IP/incident-response-playbook/actions/workflows/ci.yml)
+
 Production-style **incident response playbooks** (NIST SP 800-61 lifecycle), a **tabletop
 exercise** to test them, and a tested **incident-severity classifier** for consistent triage.
 
