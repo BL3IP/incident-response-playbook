@@ -12,7 +12,7 @@ a runnable tabletop, and a tool that makes severity/SLA decisions repeatable.
 |------|-----------|
 | [`playbooks/ransomware-playbook.md`](./playbooks/ransomware-playbook.md) | Full NIST 800-61 ransomware playbook + RACI |
 | [`playbooks/phishing-bec-playbook.md`](./playbooks/phishing-bec-playbook.md) | Phishing / Business Email Compromise playbook |
-| [`tabletop/ransomware-tabletop-exercise.md`](./tabletop/ransomware-tabletop-exercise.md) | 5-inject CISA-style tabletop + after-action |
+| [`tabletop/ransomware-tabletop-exercise.md`](./tabletop/ransomware-tabletop-exercise.md) | 5-inject CISA-style tabletop + after-action (**fictional "Northwind Trading" training scenario**) |
 | [`tools/severity_calculator.py`](./tools/severity_calculator.py) | Impact × urgency → SEV tier, SLA, comms |
 
 References: [counteractive IR plan template](https://github.com/counteractive/incident-response-plan-template),
